@@ -1,0 +1,31 @@
+menu "Voice Node Config"
+
+config VOICE_WIFI_SSID
+    string "WiFi SSID"
+    default "moto g(6) 1062"
+
+config VOICE_WIFI_PASS
+    string "WiFi Password"
+    default "matt1234"
+
+config VOICE_MQTT_URI
+    string "MQTT broker URI"
+    default "mqtt://192.168.1.10:1883"
+
+config VOICE_WS_URL
+    string "WebSocket URL"
+    default "ws://192.168.1.15:8080/audio/kitchen"  # change <room>
+
+config VOICE_ROOM
+    string "Room label"
+    default "kitchen"
+
+config VOICE_SAMPLE_RATE
+    int "Sample rate (Hz)"
+    default 16000
+
+config VOICE_ENERGY_THRESH
+    int "VAD energy threshold (RMS)"
+    default 500
+
+endmenu

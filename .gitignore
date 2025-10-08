@@ -1,0 +1,77 @@
+# -----------------------------------------------------------------------------
+# ESP-IDF / Espressif project .gitignore
+# -----------------------------------------------------------------------------
+
+# Build artifacts
+/build/
+/dist/
+/out/
+/*.bin
+/*.elf
+/*.map
+/*.bin.tmp
+*.a
+
+# IDF CMake / Ninja build cache
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+*.cmake.in
+
+# VS Code / ESP-IDF plugin / PlatformIO
+.vscode/
+.vscode-esp-idf/
+.settings/
+.idea/
+.clangd/
+.clang-format
+*.code-workspace
+
+# Python / virtual envs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env/
+.venv/
+env/
+venv/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Logs / debug dumps
+*.log
+*.trace
+*.pcap
+*.dmp
+*.bak
+
+# Temporary / generated files
+*.tmp
+*.swp
+*.swo
+*.old
+*~
+.DS_Store
+Thumbs.db
+
+# IDF managed components cache
+managed_components/
+components/*/.cache/
+components/*/build/
+
+# Binary partitions / flash images
+*.bin
+*.hex
+*.img
+*.map
+*.dump
+
+# Local configuration (wifi creds, tokens, etc.)
+sdkconfig
+sdkconfig.old
+local_config.h
+secrets.h
+
